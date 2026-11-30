@@ -37,6 +37,8 @@ The primary criterion for inclusion is that the entry has made a positive impact
 
 | Name | Repository | Author | Reference | Summary |
 |:----:|:----------:|:------:|:---------:|:--------|
+| Cairn | [oritera/Cairn](https://github.com/oritera/Cairn) | [oritera](https://github.com/oritera) | | Cairn is a general-purpose problem-solving engine. It defines no roles, no workflows. Given an origin and a goal, it searches for a path through an unknown state space. AI Penetration Testing is one such problem — and a proven one. |
+| ARTEX | [Autumn-27/ARTEX](https://github.com/Autumn-27) | [Autumn-27](https://github.com/Autumn-27) | | ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around a scanner: a planner splits a goal into intents, workers execute them with real tools, and the results are written back into two linked graphs: one for what you know about the target, one for how the test is progressing. Every finding can carry the captured request and response that justify it, and every autonomous action passes through scope rules, approval gates and budgets. |
 
 ## Blogs & Researchers
 
